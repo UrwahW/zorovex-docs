@@ -79,8 +79,11 @@ Sprint goal: [Sprint_01.md](../08_Sprints/Sprint_01.md)
 | ORG | Organizations and multi-tenancy |
 | UI | Frontend screens and layout |
 | BUS | Business setup and onboarding |
+| WA | WhatsApp Production Program (`09_Cursor/WHATSAPP/`) |
 
 Format: `{PREFIX}-{NNN}.md` (e.g. `AUTH-001.md`)
+
+WhatsApp production workstreams (do not start without approval): [WHATSAPP/README.md](WHATSAPP/README.md)
 
 ---
 
